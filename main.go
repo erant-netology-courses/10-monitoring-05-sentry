@@ -10,7 +10,7 @@ import (
 func main() {
   err := sentry.Init(sentry.ClientOptions{
     Dsn: "",
-		Debug: true,
+    Debug: true,
     // Enable logs to be sent to Sentry
     EnableLogs: true,
     // Set TracesSampleRate to 1.0 to capture 100%
@@ -22,18 +22,12 @@ func main() {
     log.Fatalf("sentry.Init: %s", err)
   }
 
-	sentry.CaptureMessage("It works!")
-	sentry.Flush(5 * time.Second)
+  sentry.CaptureMessage("It works!")
+  sentry.Flush(5 * time.Second)
 
-	// Проверь, было ли событие отправлено
-	if sentry.LastEventID() != "" {
-			log.Println("Event sent successfully, ID:", sentry.LastEventID())
-	} else {
-			log.Println("Event was NOT sent!")
-	}
-
-  // // Flush buffered events before the program terminates.
-  // defer sentry.Flush(5 * time.Second)
-
-  // sentry.CaptureMessage("It works!")
+  if sentry.LastEventID() != "" {
+      log.Println("Event sent successfully, ID:", sentry.LastEventID())
+  } else {
+      log.Println("Event was NOT sent!")
+  }
 }
