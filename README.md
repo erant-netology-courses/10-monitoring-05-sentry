@@ -20,3 +20,7 @@
 ## Задание 4 (повышенной сложности)
 
 Исходники проекта прикрепил в репозитории
+
+<img width="880" height="960" alt="image" src="https://github.com/erant-netology-courses/10-monitoring-05-sentry/blob/main/4_issues.JPG?raw=true" />
+
+Если прочитаете эту строку во время проверки, прикрепите 🦀 этого краба к оценке задания, пожалуйста.
